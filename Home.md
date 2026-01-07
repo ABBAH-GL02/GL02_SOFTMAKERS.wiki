@@ -23,7 +23,7 @@ Pages destinées aux développeurs assurant la reprise, l’évolution et la qua
 
 - **[Technologies & choix techniques](https://github.com/ABBAH-GL02/GL02_SOFTMAKERS/wiki/Technologies-&-choix-techniques)**  
 
-- **Structure du code**  
+- **[Structure du code](https://github.com/ABBAH-GL02/GL02_SOFTMAKERS/wiki/Structure-du-code)** 
 
 - **Architecture logicielle**  
 
