@@ -16,10 +16,16 @@ Le **ministère de l’Éducation de la République de Sealand (SRYEM)** dévelo
 
 - **[Tests & validation](Tests-&-validation)**  
 
+- **Fonctionnalités proposées**  
+
 ### Guide de développeur
 Pages destinées aux développeurs assurant la reprise, l’évolution et la qualité du projet.
 
 - **[Technologies & choix techniques](Technologies-et-choix-techniques)**  
+
+- **Architecture du code**  
+
+- **Limites et pistes d'amélioration**  
 
 ---
 
