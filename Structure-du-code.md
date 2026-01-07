@@ -6,12 +6,12 @@ Cette page présente l’organisation générale du projet et le rôle des princ
 ## Arborescence du projet
 
 ```
-/actions            # Implémentation des fonctionnalités (menus, logique métier)
+/actions            # Implémentation des fonctionnalités (logique métier)
 /examens            # Fichiers d’examens au format GIFT
 /profil_examen      # Profils d’examens générés (HTML)
-/scripts            # Scripts utilitaires
+/scripts            # Scripts utilitaires de test dev
 /spec               # Tests unitaires (Jasmine)
-/utils               # Fonctions utilitaires (ex : couleurs CLI)
+/utils              # Fonctions utilitaires (ex : couleurs CLI)
 /vcards             # Fichiers vCard générés
 
 GiftParser.js       # Parsing et lecture du format GIFT
@@ -43,7 +43,9 @@ Le dossier `actions/` regroupe les fonctionnalités du logiciel :
 
 Chaque action correspond à une option du menu.
 
----
+## Dossier `utils/`
+
+Le dossier `utils/` regroupe des **fonctions utilitaires réutilisables**, indépendantes des menus et de l’interface CLI.  
 
 ## Dossiers de données et de sorties
 
@@ -53,6 +55,10 @@ Chaque action correspond à une option du menu.
 
 ---
 
-## Tests
+## Dossiers `script/` et `spec/`
 
+Le dossier `scripts/` contient des **scripts de développement et de vérification rapide**.  
+Ils ne font pas partie du fonctionnement normal de l’application et ne sont **pas appelés depuis le menu principal**.
+
+Le dossier `spec/` contient des **tests unitaires jasmine**.  
 Se réferer à la page [Tests unitaires & Validation](https://github.com/ABBAH-GL02/GL02_SOFTMAKERS/wiki/Tests-unitaires-&-validation)
