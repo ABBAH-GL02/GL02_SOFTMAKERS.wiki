@@ -23,7 +23,9 @@ Pages destinées aux développeurs assurant la reprise, l’évolution et la qua
 
 - **[Technologies & choix techniques](Technologies-et-choix-techniques)**  
 
-- **Architecture du code**  
+- **Structure du code**  
+
+- **Architecture logicielle**  
 
 - **Limites et pistes d'amélioration**  
 
