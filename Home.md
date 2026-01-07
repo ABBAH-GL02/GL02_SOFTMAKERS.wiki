@@ -12,16 +12,16 @@ Le **ministère de l’Éducation de la République de Sealand (SRYEM)** dévelo
 
 ### Prise en main de l'application
 
-- **[Installation & utilisation de l'application](Installation-&-utilisation-de-l'application)**  
+- **[Installation & utilisation de l'application](https://github.com/ABBAH-GL02/GL02_SOFTMAKERS/wiki/Installation-&-utilisation-de-l'application)**  
 
-- **[Tests unitaires & validation](Tests-unitaires-&-validation)**  
+- **[Tests unitaires & validation](https://github.com/ABBAH-GL02/GL02_SOFTMAKERS/wiki/Tests-unitaires-&-validation)**  
 
 - **Fonctionnalités proposées**  
 
 ### Guide de développeur
 Pages destinées aux développeurs assurant la reprise, l’évolution et la qualité du projet.
 
-- **[Technologies & choix techniques](Technologies-et-choix-techniques)**  
+- **[Technologies & choix techniques](https://github.com/ABBAH-GL02/GL02_SOFTMAKERS/wiki/Technologies-&-choix-techniques)**  
 
 - **Structure du code**  
 
