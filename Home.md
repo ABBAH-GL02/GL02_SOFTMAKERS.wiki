@@ -12,9 +12,9 @@ Le **ministère de l’Éducation de la République de Sealand (SRYEM)** dévelo
 
 ### Prise en main de l'application
 
-- **[Installation & utilisation](Installation-et-utilisation)**  
+- **[Installation & utilisation de l'application](Installation-&-utilisation-de-l'application)**  
 
-- **[Tests & validation](Tests-&-validation)**  
+- **[Tests unitaires & validation](Tests-unitaires-&-validation)**  
 
 - **Fonctionnalités proposées**  
 
