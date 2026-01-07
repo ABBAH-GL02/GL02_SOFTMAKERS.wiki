@@ -10,6 +10,10 @@ Le projet est développé en **JavaScript** et s’exécute avec **Node.js** en 
 - Exécution multiplateforme (Windows / Linux / macOS) demandée dans le cahier des charges
 - Gestion simple des entrées/sorties terminal
 
+### Utilisation des Modules ES
+Les **modules ES** sont le système moderne de gestion des fichiers en JavaScript. L’utilisation des modules ES remplace l’ancien système `require`.  
+Ce système permet de **structurer le code en fichiers indépendants**, chacun ayant une responsabilité claire.  
+
 ## Modules Node.js utilisés
 
 - **readline/promises**  : Menus et saisie utilisateur dans le terminal
