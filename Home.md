@@ -25,9 +25,9 @@ Pages destinées aux développeurs assurant la reprise, l’évolution et la qua
 
 - **[Structure du code](https://github.com/ABBAH-GL02/GL02_SOFTMAKERS/wiki/Structure-du-code)** 
 
-- **Architecture logicielle**  (en cours de rédaction)
+- **Architecture logicielle(https://github.com/ABBAH-GL02/GL02_SOFTMAKERS/wiki/Architecture-logicielle)**
 
-- **Limites et pistes d'amélioration**  (en cours de rédaction)
+- **Limites et pistes d'amélioration(https://github.com/ABBAH-GL02/GL02_SOFTMAKERS/wiki/Limites-et-pistes-d'amélioration)**
 
 ---
 
