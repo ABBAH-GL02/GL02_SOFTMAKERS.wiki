@@ -36,3 +36,7 @@ Ce Wiki est destiné à :
 - documenter les **choix techniques et fonctionnels**,
 - assurer la **traçabilité avec le cahier des charges**,
 - servir de référence tout au long du cycle de vie du projet.
+
+---
+
+**Merci pour votre attention**
