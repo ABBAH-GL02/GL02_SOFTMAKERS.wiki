@@ -16,7 +16,7 @@ Le **ministère de l’Éducation de la République de Sealand (SRYEM)** dévelo
 
 - **[Tests unitaires & validation](https://github.com/ABBAH-GL02/GL02_SOFTMAKERS/wiki/Tests-unitaires-&-validation)**  
 
-- **[Fonctionnalités proposées](https://github.com/ABBAH-GL02/GL02_SOFTMAKERS/wiki/Fonctionnalités-du-logiciel)**
+- **[Fonctionnalités proposées par le logiciel](https://github.com/ABBAH-GL02/GL02_SOFTMAKERS/wiki/Fonctionnalités-du-logiciel)**
 
 ### Guide de développeur
 Pages destinées aux développeurs assurant la reprise, l’évolution et la qualité du projet.
